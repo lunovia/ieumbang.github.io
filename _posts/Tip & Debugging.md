@@ -174,9 +174,9 @@ python -m pip install -r requirements.txt
 
 **[스크린샷 1: PowerShell 실행 정책 오류 해결 및 Pyrebase 모듈 정상 작동 확인]**
 
-({{ site.baseurl }}/assets/powershell-debugging.png)
+![PowerShell 오류 해결 과정]({{ site.baseurl }}/assets/powershell-debugging.png)
 
-*Figure 1. Resolving the PowerShell execution policy error and verifying the Pyrebase module.*
+*Figure 1. Resolving the PowerShell execution policy error.*
 
 ## 5. 구현 결과 (Result)
 
