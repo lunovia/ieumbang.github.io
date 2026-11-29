@@ -172,11 +172,7 @@ python -m pip install -r requirements.txt
 
 `requirements.txt`를 활용하면 프로젝트에 필요한 패키지를 한 번에 설치할 수 있으며, 팀원들이 일관된 개발 환경을 구성하는 데에도 도움이 된다.
 
-**[스크린샷 1: PowerShell 실행 정책 오류 해결 및 Pyrebase 모듈 정상 작동 확인]**
-
-![PowerShell 오류 해결 과정](assets/firebase-review-data.png)
-
-*Figure 1. Resolving the PowerShell execution policy error.*
+![PowerShell 오류 해결 과정](복사한 이미지 URL)
 
 ## 5. 구현 결과 (Result)
 
@@ -186,9 +182,7 @@ Python 스크립트를 활용하여 다섯 개의 테스트 리뷰 데이터를 
 
 아래는 Firebase Realtime Database에 저장된 리뷰 데이터의 모습이다. 다섯 개의 리뷰가 서로 다른 ID를 가지고 있으며, 개별 리뷰에는 본문, 이미지 경로, 상품명, 평점, 제목이 저장되어 있는 것을 확인할 수 있다.
 
-**[스크린샷 2 삽입: Firebase Realtime Database에 저장된 리뷰 데이터]**
-
-*Figure 2. Review data stored in Firebase Realtime Database with unique IDs.*
+![Firebase 리뷰 데이터](복사한 이미지 URL)
 
 다만 현재 스크립트는 실행할 때마다 새로운 고유 ID를 생성하기 때문에 동일한 스크립트를 반복적으로 실행하면 중복된 내용의 리뷰가 등록될 수 있다.
 
