@@ -1,3 +1,8 @@
+---
+title: "macOS에서 Flask와 Pyrebase4를 활용한 EwhaMarket 개발 환경 구축 가이드"
+date: 2026-11-29
+---
+
 # macOS에서 Flask와 Pyrebase4를 활용한 EwhaMarket 개발 환경 구축 가이드
 
 **Category:** Guide
