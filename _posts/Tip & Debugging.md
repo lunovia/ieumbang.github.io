@@ -172,7 +172,7 @@ python -m pip install -r requirements.txt
 
 `requirements.txt`를 활용하면 프로젝트에 필요한 패키지를 한 번에 설치할 수 있으며, 팀원들이 일관된 개발 환경을 구성하는 데에도 도움이 된다.
 
-![PowerShell 오류 해결 과정](복사한 이미지 URL)
+![PowerShell 오류 해결 과정](../assets/powershell-debugging.png)
 
 ## 5. 구현 결과 (Result)
 
