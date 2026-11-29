@@ -172,7 +172,9 @@ python -m pip install -r requirements.txt
 
 `requirements.txt`를 활용하면 프로젝트에 필요한 패키지를 한 번에 설치할 수 있으며, 팀원들이 일관된 개발 환경을 구성하는 데에도 도움이 된다.
 
-**[스크린샷 1 삽입: PowerShell 실행 정책 오류 해결 및 Pyrebase 모듈 정상 작동 확인]**
+**[스크린샷 1: PowerShell 실행 정책 오류 해결 및 Pyrebase 모듈 정상 작동 확인]**
+
+({{ site.baseurl }}/assets/powershell-debugging.png)
 
 *Figure 1. Resolving the PowerShell execution policy error and verifying the Pyrebase module.*
 
