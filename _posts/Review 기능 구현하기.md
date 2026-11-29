@@ -1,3 +1,4 @@
+
 # Review 기능 구현하기
 
 Explanation: 거주 후기
@@ -351,13 +352,10 @@ hp.addEventListener('click',function(){on=!on;hp.classList.toggle('on',on);hn.te
 
 문서에 이미지 경로를 포함해둔 코드가 몇 줄 있었으나 먼저 페이지 틀 자체를 보기 위해 다른 폴더로 옮겨두었다 
 
-![image.png](image.png)
-
-![image.png](image%201.png)
-
-![image.png](image%202.png)
-
-![image.png](image%203.png)
+<img width="2880" height="1800" alt="스크린샷 2026-11-29 185727" src="https://github.com/user-attachments/assets/fdbef8ad-b307-43ed-9531-73712eae131e" />
+<img width="2880" height="1800" alt="스크린샷 2026-11-29 185805" src="https://github.com/user-attachments/assets/470b78bc-b5d3-41aa-a933-ab47fed24598" />
+<img width="2880" height="1800" alt="스크린샷 2026-11-29 185835" src="https://github.com/user-attachments/assets/5e014e7b-aacd-465f-9135-12ffb643c10a" />
+<img width="2880" height="1800" alt="스크린샷 2026-11-29 185851" src="https://github.com/user-attachments/assets/875104b3-612a-4652-9eac-ab5bb680a2bb" />
 
 # Conclusion
 
