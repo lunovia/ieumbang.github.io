@@ -33,7 +33,7 @@ AJAX에서는 JavaScript가 백그라운드에서 서버에 요청을 보내고,
 
 좋아요 버튼을 누르면 JavaScript가 Flask 서버에 요청을 보내고, 서버가 Firebase Realtime Database의 값을 확인하거나 변경한 뒤 JSON으로 결과를 돌려준다. JavaScript는 그 결과에 따라 버튼 모양을 바꾼다.
 
-![AJAX 통신 흐름도](https://lunovia.github.io/ieumbang.github.io/assets/images/ajax-flow.png)
+![AJAX 통신 흐름도](https://lunovia.github.io/ieumbang.github.io/assets/ajax-flow.png)
 
 ## 3. 프로젝트에서의 AJAX 활용
 
