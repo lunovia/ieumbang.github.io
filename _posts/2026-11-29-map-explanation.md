@@ -13,9 +13,9 @@ categories: [Explanation]
 
 ## 지도 화면은 두 가지입니다
 
-![방 찾기 화면의 카카오 지도]({{ "/assets/images/map-find-kakao.png" | relative_url }})
+![방 찾기 화면의 카카오 지도](https://lunovia.github.io/ieumbang.github.io/assets/images/map-find-kakao.png)
 
-![동네 지도 화면]({{ "/assets/images/map-neighbor-kakao.png" | relative_url }})
+![동네 지도 화면](https://lunovia.github.io/ieumbang.github.io/assets/images/map-neighbor-kakao.png)
 
 
 이음방의 지도는 `ieumbang/map.html` 한 페이지 안에서 두 가지 화면으로 나뉩니다.
