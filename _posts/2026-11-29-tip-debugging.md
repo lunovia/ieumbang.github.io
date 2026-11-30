@@ -240,12 +240,13 @@ http://localhost:8000/ieumbang/map.html
 **API를 사용할 수 없는 경우**
 
 외부 지도를 불러오지 않고 기존에 HTML과 CSS로 구현한 기본 그림 지도를 표시하도록 구성하였다.
+![ ](../assets/kakao-map-success.png)
 
-[스크린샷 1 삽입: 카카오 지도 API가 연동된 화면]
 
 *Figure 1. Map displayed using the Kakao Maps API.*
+![ ](../assets/kakao-map-fallback.png)
 
-[스크린샷 2 삽입: API 키가 없을 때 표시되는 기본 지도]
+
 
 *Figure 2. Fallback map displayed without the Kakao Maps API.*
 
