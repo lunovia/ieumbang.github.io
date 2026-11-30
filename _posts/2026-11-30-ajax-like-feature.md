@@ -23,7 +23,7 @@ AJAX(Asynchronous JavaScript and XML)는 웹 페이지를 새로고침하지 않
 
 이음방의 좋아요 기능에서는 사용자가 좋아요 버튼을 누르면 JavaScript가 Flask 서버에 요청을 보내고, 서버에서 처리한 결과를 JSON 형태로 다시 전달한다. 전달받은 결과에 따라 화면의 좋아요 상태가 변경된다.
 
-![AJAX 통신 흐름도]({{ site.baseurl }}/assets/ajax-flow.png)
+![AJAX 통신 흐름도](/assets/ajax-flow.png)
 
 위 흐름처럼 브라우저에서 `fetch()`를 통해 Flask 서버에 요청을 보내고, 서버는 데이터베이스의 좋아요 상태를 확인하거나 변경한다. 이후 JSON 응답을 브라우저에 전달하면 JavaScript가 그 결과를 화면에 반영한다.
 
