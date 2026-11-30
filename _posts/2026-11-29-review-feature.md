@@ -4,6 +4,7 @@ date: 2026-11-29 12:00:00 +0900
 categories: [Explanation]
 tags: [HTML, CSS, JavaScript, Review]
 Explanation: 거주 후기
+---
 Context
 ‘이음방’은 자취하는 학생들이 방에 관한 정보를 찾기 편하게 하는 서비스이다. 방을 내놓고, 거래하는 기능이 구현됐으니 더 솔직하고 자세한 정보를 위한 ‘거주 후기’ 기능 또한 필요했다.
 Goals: 구현할 기능들
